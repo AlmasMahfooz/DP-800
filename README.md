@@ -1,5 +1,14 @@
 # DP-800
 
+
+https://warren-530.github.io/dp800-practice/
+https://fahmymahamud.github.io/dp800-practice/
+
+
+
+
+
+
 SQL 2025 
 Vector Data Type
 
